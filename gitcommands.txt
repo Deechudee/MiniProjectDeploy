@@ -1,0 +1,15 @@
+   1 git --version                                                                                                              
+   4 git config                                                                                                                 
+   5 git config --global user.name "Deekshitha1405"                                                                             
+   6 git init                                                                                                                   
+   7 git add .                                                                                                                  
+   8 git commit -m "Initial Commit"                                                                                             
+   9 git branch -M main                                                                                                         
+  10 git remote add origin https://github.com/Deechudee/MiniProjectDeploy.git                                                   
+  11 git push -u origin main                                                                                                    
+  12 git status
+
+  Existing :
+  git add .
+  git commit -m "new file"
+  git push -u  origin new file
